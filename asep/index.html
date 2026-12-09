@@ -1,73 +1,64 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-4 lines hidden
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23060a14'/%3E%3Cpath d='M18 6v11.5a4.5 4.5 0 1 1-4-4.47V16a1.8 1.8 0 1 0 1.4 1.75V6h2.6c.4 2.2 2 3.8 4.2 4.1v2.7c-1.6-.2-3-.9-4.2-2z' fill='%233b82f6'/%3E%3C/svg%3E" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#050b18">
+  <meta name="description" content="Snap Rafz — TikTok downloader dengan tampilan glossy blue and black.">
+  <title>Snap Rafz — TikTok Downloader</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="bg-glow" aria-hidden="true"></div>
-  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
- 
-  <!-- ===== HEADER ===== -->
-  <header class="nav">
-24 lines hidden
-    <!-- ===== HERO ===== -->
-    <section class="hero">
-      <div class="container hero-inner">
-        <div class="badge">⚡ Gratis · Tanpa Watermark · Tanpa Aplikasi</div>
-        <div class="badge">
-          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M13 2 3 14h7l-1 8 10-12h-7z"/></svg>
-          Gratis · Tanpa Watermark · Tanpa Aplikasi
-        </div>
-        <h1>Rafz TikTok <span class="grad">Downloader</span></h1>
-        <p class="hero-sub">
-          Unduh video TikTok favoritmu tanpa watermark dalam kualitas HD (MP4 &amp; MP3)
-8 lines hidden
-              <path fill="currentColor" d="M7.05 16.95a4 4 0 0 1 0-5.66l3.54-3.53 1.41 1.41-3.53 3.54a2 2 0 0 0 2.83 2.82l3.53-3.53 1.42 1.41-3.54 3.54a4 4 0 0 1-5.66 0Zm9.9-9.9a4 4 0 0 1 0 5.66l-3.54 3.53-1.41-1.41 3.53-3.54a2 2 0 0 0-2.83-2.82l-3.53 3.53-1.42-1.41 3.54-3.54a4 4 0 0 1 5.66 0Z"/>
-            </svg>
-            <input type="text" id="urlInput" placeholder="Tempel tautan video TikTok di sini..." aria-label="Tautan video TikTok" />
-            <button type="button" class="paste-btn" id="pasteBtn" title="Tempel dari clipboard">
-              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M16 4h-1.2a3 3 0 0 0-5.6 0H8a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm-4-1a1 1 0 1 1 0 2 1 1 0 0 1 0-2Z"/></svg>
-              <span>Tempel</span>
-            </button>
-            <button type="button" class="clear-btn" id="clearBtn" aria-label="Hapus">
-              <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm3.54 12.12-1.42 1.42L12 13.41l-2.12 2.13-1.42-1.42L10.59 12 8.46 9.88l1.42-1.42L12 10.59l2.12-2.13 1.42 1.42L13.41 12l2.13 2.12Z"/></svg>
-            </button>
-23 lines hidden
-              <div class="result-meta">
-                <span class="chip"><b>@</b><span id="resAuthor">author</span></span>
-                <span class="chip" id="resDuration">00:00</span>
-                <button type="button" class="chip chip-btn" id="copyLink">
-                  <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1Zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2Zm0 16H8V7h11v14Z"/></svg>
-                  Salin tautan
-                </button>
-              </div>
-              <div class="dl-actions">
-                <a class="action-btn primary" id="btnNoWm" download>
-186 lines hidden
-    <!-- ===== CTA ===== -->
-    <section class="cta">
-      <div class="container cta-inner">
-        <h2>Bagikan jika bermanfaat! 🥰</h2>
-        <h2>Bagikan jika bermanfaat!</h2>
-        <p>Kami berusaha menjaga situs ini tetap gratis. Jika pengunduh ini membantu, bagikan ke teman-temanmu!</p>
-        <a href="#top" class="cta-btn">Mulai Unduh Sekarang</a>
-      </div>
-20 lines hidden
-    </div>
-  </footer>
- 
-  <button class="to-top" id="toTop" aria-label="Kembali ke atas">
-    <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 4 4 12l1.4 1.4L11 7.8V20h2V7.8l5.6 5.6L20 12z"/></svg>
-  </button>
- 
-  <div class="toast-wrap" id="toastWrap" aria-live="polite"></div>
- 
-  <script src="script.js"><\/script>
-</body>
-  </html>
+<div class="ambient a1"></div><div class="ambient a2"></div>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">S<span>R</span></span><span>SNAP <b>RAFZ</b><small>VIDEO TOOLKIT</small></span></a>
+  <nav><a href="#features">Fitur</a><a href="#how">Cara pakai</a><a href="#faq">FAQ</a></nav>
+  <a class="top-cta" href="#downloader">Mulai sekarang <span>↗</span></a>
+  <button class="menu-toggle" aria-label="Buka menu">☰</button>
+</header>
+<main>
+<section class="hero">
+  <div class="eyebrow"><i></i> SIMPLE • FAST • WEB-BASED</div>
+  <h1>Save the moment.<br><span>Keep it clean.</span></h1>
+  <p class="hero-copy">Unduh video TikTok untuk disimpan secara praktis. Satu link, beberapa pilihan format, tanpa aplikasi tambahan.</p>
+  <div class="trust-row"><span>✦ No sign up</span><span>✦ Mobile friendly</span><span>✦ MP4 / MP3 ready</span></div>
+  <div class="downloader glass" id="downloader">
+    <div class="input-label"><span class="link-icon">↗</span> TEMPEL LINK TIKTOK</div>
+    <div class="input-row"><input id="videoUrl" type="url" placeholder="https://www.tiktok.com/@username/video/..." autocomplete="url"><button id="pasteBtn" class="paste-btn">Tempel</button><button id="downloadBtn" class="primary-btn">Proses <span>→</span></button></div>
+    <div class="input-foot"><span>▣ Mendukung link video publik TikTok</span><span id="statusText">Siap digunakan</span></div>
+    <div id="result" class="result-panel" hidden></div>
+  </div>
+  <div class="hero-note">Gunakan hanya untuk konten yang Anda miliki atau telah mendapat izin dari pemiliknya.</div>
+  <div class="orb orb-one"></div><div class="orb orb-two"></div>
+</section>
+<section class="stats">
+ <div><strong>01</strong><span>Paste link</span></div><div><strong>02</strong><span>Pilih format</span></div><div><strong>03</strong><span>Simpan file</span></div>
+</section>
+<section class="section" id="features">
+ <div class="section-head"><div><div class="eyebrow">BUILT FOR EVERYDAY</div><h2>Everything you need.<br><span>Nothing you don't.</span></h2></div><p>Pengalaman yang ringkas dengan detail yang dibuat untuk tetap nyaman di desktop maupun ponsel.</p></div>
+ <div class="feature-grid">
+  <article class="feature-card featured"><div class="feature-icon">✧</div><h3>Clean download flow</h3><p>Alur sederhana untuk memproses tautan dan memilih hasil yang tersedia.</p><span class="card-glow"></span></article>
+  <article class="feature-card"><div class="feature-icon">◈</div><h3>Video & audio</h3><p>Siapkan opsi MP4 untuk video dan MP3 untuk audio ketika backend mendukungnya.</p></article>
+  <article class="feature-card"><div class="feature-icon">▧</div><h3>Responsive layout</h3><p>Tampilan otomatis menyesuaikan layar ponsel, tablet, dan desktop.</p></article>
+  <article class="feature-card"><div class="feature-icon">⌁</div><h3>Private by design</h3><p>Tidak meminta akun TikTok atau kata sandi. Jangan pernah masukkan kredensial.</p></article>
+  <article class="feature-card"><div class="feature-icon">⚡</div><h3>Quick actions</h3><p>Tempel tautan, salin hasil, dan bersihkan kolom dengan satu sentuhan.</p></article>
+  <article class="feature-card"><div class="feature-icon">◉</div><h3>Modern interface</h3><p>Glass panels, glossy blue accents, subtle motion, dan kontras yang nyaman.</p></article>
+ </div>
+</section>
+<section class="how-section" id="how"><div class="how-inner"><div class="eyebrow">THREE EASY STEPS</div><h2>Ready in <span>three steps.</span></h2>
+ <div class="steps"><div class="step"><b>01</b><h3>Copy link</h3><p>Buka video TikTok, tekan Bagikan, lalu pilih Salin Tautan.</p></div><div class="step"><b>02</b><h3>Paste here</h3><p>Tempel tautan video publik pada kolom Snap Rafz.</p></div><div class="step"><b>03</b><h3>Save your file</h3><p>Pilih format unduhan yang disediakan layanan pemroses.</p></div></div>
+</div></section>
+<section class="section faq-section" id="faq"><div class="section-head"><div><div class="eyebrow">NEED TO KNOW</div><h2>Frequently asked<br><span>questions.</span></h2></div><p>Informasi singkat sebelum menggunakan Snap Rafz.</p></div>
+ <div class="faq-list">
+  <details><summary>Apakah Snap Rafz sudah bisa mengunduh video langsung?<i>＋</i></summary><p>Antarmuka sudah siap. Fungsi unduh nyata memerlukan API/backend downloader yang sah. Atur alamat API di file <code>app.js</code> sebelum dipublikasikan.</p></details>
+  <details><summary>Apakah perlu login TikTok?<i>＋</i></summary><p>Tidak. Jangan pernah memasukkan kata sandi atau kode verifikasi TikTok ke layanan downloader pihak ketiga.</p></details>
+  <details><summary>Apakah bisa digunakan di HP?<i>＋</i></summary><p>Bisa. Layout dibuat responsif untuk Android, iPhone, tablet, dan desktop.</p></details>
+  <details><summary>Bolehkah mengunggah ulang video orang lain?<i>＋</i></summary><p>Pastikan Anda memiliki hak atau izin yang diperlukan. Hormati hak cipta, privasi, dan ketentuan platform.</p></details>
+ </div>
+</section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-mark">S<span>R</span></span><span>SNAP <b>RAFZ</b><small>VIDEO TOOLKIT</small></span></a><p>© <span id="year"></span> Snap Rafz. Independent tool, not affiliated with TikTok or ByteDance.</p><a href="#downloader">Back to top ↑</a></footer>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>
